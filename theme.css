@@ -1,0 +1,14 @@
+:root {
+  --brand-50: #f6fbff;
+  --brand-100: #eaf7ff;
+  --brand-200: #cbeeff;
+  --brand-300: #9bdcff;
+  --brand-400: #5fbfff;
+  --brand-500: #229fff;
+  --brand-600: #1b7fd8;
+  --brand-700: #145fa3;
+  --brand-800: #0d3f6f;
+  --brand-900: #071f3a;
+}
+
+@import "tailwindcss";
